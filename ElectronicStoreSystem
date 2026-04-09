@@ -1,0 +1,99 @@
+run:
+
+Login Required
+Username: admin
+Password: 1234
+Login Successful!
+
+===== ELECTRONIC STORE SYSTEM =====
+1. Add Product
+2. View Products
+3. Search Product
+4. Buy Product
+5. Update Product
+6. Delete Product
+7. Sales Report
+8. Exit
+Enter choice: 1
+Enter Product Name: mobiles
+Enter Price: 15000
+Enter Quantity: 10
+Product Added! ID: 100
+
+===== ELECTRONIC STORE SYSTEM =====
+1. Add Product
+2. View Products
+3. Search Product
+4. Buy Product
+5. Update Product
+6. Delete Product
+7. Sales Report
+8. Exit
+Enter choice: 2
+
+ID   Name   Price   Quantity
+100   mobiles   15000.0   10
+
+===== ELECTRONIC STORE SYSTEM =====
+1. Add Product
+2. View Products
+3. Search Product
+4. Buy Product
+5. Update Product
+6. Delete Product
+7. Sales Report
+8. Exit
+Enter choice: 3
+Enter Product Name: mobile
+Product Not Found!
+
+===== ELECTRONIC STORE SYSTEM =====
+1. Add Product
+2. View Products
+3. Search Product
+4. Buy Product
+5. Update Product
+6. Delete Product
+7. Sales Report
+8. Exit
+Enter choice: 4
+Enter Product ID: 101
+Product Not Found!
+
+===== ELECTRONIC STORE SYSTEM =====
+1. Add Product
+2. View Products
+3. Search Product
+4. Buy Product
+5. Update Product
+6. Delete Product
+7. Sales Report
+8. Exit
+Enter choice: 5
+Enter Product ID: 102
+Not Found!
+
+===== ELECTRONIC STORE SYSTEM =====
+1. Add Product
+2. View Products
+3. Search Product
+4. Buy Product
+5. Update Product
+6. Delete Product
+7. Sales Report
+8. Exit
+Enter choice: 7
+Total Sales: ?0.0
+
+===== ELECTRONIC STORE SYSTEM =====
+1. Add Product
+2. View Products
+3. Search Product
+4. Buy Product
+5. Update Product
+6. Delete Product
+7. Sales Report
+8. Exit
+Enter choice: 8
+Data Saved!
+BUILD SUCCESSFUL (total time: 1 minute 29 seconds)
